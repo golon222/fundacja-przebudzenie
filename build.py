@@ -38,6 +38,7 @@ ORG = {
     "description": "Fundacja wspierająca dzieci i młodzież w odkrywaniu i rozwijaniu ich potencjału: edukacja, rozwój talentów, wychowanie społeczne, sport i zdrowie, wsparcie rodzin w kryzysie oraz pomoc materialna.",
     "slogan": "Budząc potencjał, budzimy przyszłość.",
     "email": "przebudzeniefundacja@gmail.com",
+    "telephone": "+48 698 741 006",
     "taxID": "8411742753",
     "identifier": [
         {"@type": "PropertyValue", "propertyID": "KRS", "value": "0001189157"},
@@ -60,7 +61,7 @@ ORG = {
         {"@type": "OrganizationRole", "roleName": "Członkini Zarządu", "member": {"@type": "Person", "name": "Zuzanna Urszula Wilmont"}},
         {"@type": "OrganizationRole", "roleName": "Członkini Zarządu", "member": {"@type": "Person", "name": "Róża Anna Wilmont"}},
     ],
-    "contactPoint": {"@type": "ContactPoint", "contactType": "kontakt ogólny", "email": "przebudzeniefundacja@gmail.com", "availableLanguage": "Polish"},
+    "contactPoint": {"@type": "ContactPoint", "contactType": "kontakt ogólny", "email": "przebudzeniefundacja@gmail.com", "telephone": "+48 698 741 006", "availableLanguage": "Polish"},
     "sameAs": ["https://www.instagram.com/fundacjaprzebudzenie/"],
 }
 WEBSITE = {"@type": "WebSite", "@id": SITE + "/#strona", "url": SITE + "/", "name": "Fundacja Przebudzenie",

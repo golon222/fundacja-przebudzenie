@@ -17,14 +17,15 @@
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
 
-  // Kopiowanie adresu e-mail
+  // Kopiowanie adresu e-mail i numeru konta
   document.querySelectorAll('[data-copy]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var label = btn.querySelector('span');
       var text = btn.getAttribute('data-copy');
-      function done() { label.textContent = 'Skopiowano'; setTimeout(function () { label.textContent = 'Kopiuj'; }, 2000); }
+      var original = label.textContent;
+      function done() { label.textContent = 'Skopiowano'; setTimeout(function () { label.textContent = original; }, 2000); }
       function fallback() {
-        var target = document.getElementById('mail');
+        var target = btn.getAttribute('data-copy-target') ? document.querySelector(btn.getAttribute('data-copy-target')) : document.getElementById('mail');
         if (!target) return;
         var r = document.createRange(); r.selectNodeContents(target);
         var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
