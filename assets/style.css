@@ -793,3 +793,9 @@ a.area:hover h3 { color: var(--blue-deep); }
 .bank-note { font-size: .9rem; color: var(--muted); max-width: 560px; }
 @media (max-width: 520px) { .bank dl div { grid-template-columns: 1fr; gap: 2px; } .bank-nr { white-space: normal; } }
 .nowrap { white-space: nowrap; }
+
+/* Spis obszarów: przyklejony tylko na komputerze i tylko przy opisach obszarów */
+@media (max-width: 900px) { .section-nav { position: static; } }
+/* Numer konta w danych fundacji: pełna szerokość, jedna linia */
+.org dl div.org-konto { grid-template-columns: 1fr; gap: 4px; }
+.org-konto dd { white-space: nowrap; font-size: clamp(.86rem, 3.9vw, 1rem); letter-spacing: -.01em; }
